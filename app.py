@@ -82,8 +82,7 @@ form_template = """
 </head>
 <body>
     <div class="card">
-        <h2 style="color: black;">🏋️ GYM DAD23</h2>
->
+        <h2 style="color: black;🏋️ GYM DAD23</h2
         <form method="POST">
             <input type="text" name="name" placeholder="Tu Nombre Completo" required>
             <input type="tel" name="phone" placeholder="Número de Teléfono" required>
